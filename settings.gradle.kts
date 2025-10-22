@@ -1,7 +1,10 @@
 rootProject.name = "otusJava"
 include("HW01-gradle")
-
-
+include("HW02-generics")
+include("HW03-annotations")
+include("HW04-gc:demo")
+include("HW04-gc:homework")
+include("HW05-byteCodes")
 
 pluginManagement {
     val jgitver: String by settings
